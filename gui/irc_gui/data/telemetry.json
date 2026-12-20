@@ -1,0 +1,1 @@
+{"joy": [0.0, 0.0, 0.0], "joy_ps5": {"axes": [], "buttons": []}, "vel": {"linear_x": 0.0, "angular_z": 0.0}, "microros": "UNKNOWN", "ping_raspi": "OFFLINE", "local_calc": {"rover_x": 0.0, "rover_z": 0.0, "velx": 0.0, "velz": 0.0, "wheels": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "timestamp": 1769430567.4869678}
